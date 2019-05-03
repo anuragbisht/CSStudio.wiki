@@ -15,7 +15,7 @@ Grabbing mechanics explains how the character picks an object in the game world.
 
 # Switching Mechanics
 Switching Mechanics decides how the player switches from primary to secondary weapon  :
-  1.  The player needs to press "W" key to switch between weapons. 
+  1.  The player needs to press "Q" key to switch between weapons. 
   2.  The switching mechanics will work exactly how you switch guns in counter strike games.
 
 # Shooting Mechanics

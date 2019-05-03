@@ -34,6 +34,6 @@ The player can have a max of 100 HP. When injured the player can apply the healt
   3. The player's health will become max once he applies the health pack.
 # Choice Mechanics
 The choice mechanics allows the players from the different choices available. This will happen according to the following storyboard:
+![](https://ibb.co/kcgW4f6)
 
-
-[https://attackontitan.fandom.com/wiki/Attack_on_Titan_2_(Game)?file=Attack_on_Titan_2_Town_Life.jpg]![](https://drive.google.com/file/d/0B-dNpAfMcQEJdGh4Q1dWRDlrQTg/view?usp=sharing)
+![](https://ibb.co/GdLKwXY)![](https://drive.google.com/file/d/0B-dNpAfMcQEJdGh4Q1dWRDlrQTg/view?usp=sharing)

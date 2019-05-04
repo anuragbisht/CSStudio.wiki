@@ -1,5 +1,5 @@
 # Plot Setup  
-Ways of Choices is a game designed to give every user not only a unique experience but also make them realise how every choice they make has varying consequences. It is a third person survival horror action adventure game.<br>
+This is a game designed to give every user not only a unique experience but also make them realise how every choice they make has varying consequences. It is a third person survival horror action adventure game.<br>
 	The story is setup in 2030; the ice caps at both poles are melting due to the global warming. The biggest ever iceberg got split from Antarctica and in the process, a virus that was frozen in the ice for thousands of years, got released which has the capabilities to turn humans into flesh eating zombies.<br>
 This setup is based on the incident that happened in Yamal peninsula in 2016. In which, anthrax was released into the atmosphere. 
 

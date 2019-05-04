@@ -34,4 +34,4 @@ The player can have a max of 100 HP. When injured the player can apply the healt
   3. The player's health will become max once he applies the health pack.
 # Choice Mechanics
 The choice mechanics allows the players from the different choices available. This will happen according to the following storyboard:
-<img src="https://ibb.co/W0tcDqy/IMG-4709.PNG" width="600"/>
+<img src="https://i.ibb.co/W0tcDqy/IMG-4709.png" width="600"/>

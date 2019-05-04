@@ -1,3 +1,7 @@
+# Virus Explained
+When the virus attacks the body, the body can either become immune to the virus by producing the anti-bodies or become the victim would become a zombie.<br> 
+The zombies are very slow and dumb in the beginning. When they get flesh to eat the virus inside them evolves which makes them faster, stronger and smarter. With time the immunity developed in the people that didn’t mutate into zombies also evolves and different traits start to manifest from different individual.
+***
 # Rules of the world
 1. A player can kill a zombie with any of the weapons.
 2. The amount of damage zombie receives depends on what weapon is used and which part of the body took the hit.

@@ -20,5 +20,5 @@ The animations for picking up the object:
    7. When player applies a health pack.
 
 ***
-Note: With time more animations will be added.
+Note: With time more animations will be added. All the storyboards related to animations will also be added here.
 ***

@@ -5,3 +5,11 @@ This setup is based on the incident that happened in Yamal peninsula in 2016. In
 
 # Vision 
 This game will take around 1 year to come to a state where it can be published. A multi-player mode can also be added to the game in the future in which the player can select from different characters and the objective would be to kill all the zombies in the town.
+
+
+# How To Use 
+## Animators and Artists
+1. All the animations required can be found not the Animation page.
+2. All the character descriptions can be found on Character page.
+3. 
+

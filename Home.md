@@ -9,7 +9,7 @@ This game will take around 1 year to come to a state where it can be published. 
 
 # How To Use 
 ## Animators and Artists
-All the  character descriptions and animations required can be found on the Character And Animation page.
+All the  character descriptions and animations required can be found on the _Character And Animation page_. All the storyboards related to animations can be found here.
 
 ## Developers 
 1. All the details about mechanics and controls which will be implemented can be found on the Mechanics page.

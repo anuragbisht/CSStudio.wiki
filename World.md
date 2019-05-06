@@ -13,3 +13,19 @@ The zombies are very slow and dumb in the beginning. When they get flesh to eat 
 8. Every time a zombie bites the player, the player will lose a certain portion of their health.
 9. Health can be recovered by using health packs.
  
+# Interactive Objects In The World
+## Weapons 
+### Club
+A club can be used to swing at the zombies. A player will always have the club. The player can add nails to his club as he makes progress int the game.
+### Pistol 
+Player won't have the pistol initially but can obtain it in the world. A pistol will fire once with every left click of the mouse. The pistol can hold a maximum of 6 bullets. After which it has to be reloaded.
+### Knife
+A player will always have a knife. Player can stab zombies with the knife. The knife stabs once with every left click of the mouse.
+## Utilities
+### Health Pack 
+A player needs health pack to recover his injuries. The amount of maximum number of health packs a player can carry depends on the backpack of the player. 
+### Ammo
+Every gun has a different type of Ammo. A player can collect as many ammo as possible of same type. The number of different types of ammo a player can carry will depend on player's backpack.  
+***
+Note: With time more objects, weapons and utilities, will be added in the list 
+***

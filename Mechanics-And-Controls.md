@@ -32,3 +32,17 @@ The choice mechanics allows the players from the different choices available. Th
 <a href="https://ibb.co/PtbZx8J"><img src="https://i.ibb.co/g6XMyCQ/IMG-4709.jpg" alt="IMG-4709" border="0" /></a>
 
 # Controls
+
+## Movement
+"W"=> Move Forward<br>
+"S"=> Move Backwards<br>
+"A"=> Move Left<br>
+"D"=> Move Right<br>
+"C"=> Crouch<br>
+## Actions
+"H"=> Consume Health Pack<br>
+"Q"=> Switch Between Primary and Secondary Weapon<br>
+"Shift"=> Run Fast<br> 
+## Mouse
+"Mouse Left"=>  Shoot/punch/stab<br> 
+"Mouse Right"=> Aim With The Gun

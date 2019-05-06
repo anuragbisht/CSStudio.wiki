@@ -14,5 +14,11 @@ This game will take around 1 year to come to a state where it can be published. 
 
 ## Developers 
 1. All the details about mechanics which will be implemented can be found on the Mechanics page.
-2. 
+2. All the controls of the game cane be found on the Controls page.
+3. All the deadlines and information about functionalities that the build should contain are enlisted on Schedule page.
+4. All the descriptions related to rule of the world and objects of the world that are to be implemented are enlisted in the World page.
 
+## Marketing 
+All the details for marketing the game are enlisted on Marketing page.
+
+  

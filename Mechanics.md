@@ -1,4 +1,4 @@
-#Mechanics
+# Mechanics
 ## Grabbing Mechanics
 Grabbing mechanics explains how the character picks an object in the game world. It has :
 

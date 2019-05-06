@@ -9,5 +9,5 @@
 "Q"=> Switch Between Primary and Secondary Weapon<br>
 "Shift"=> Run Fast<br> 
 ## Mouse
-"Mouse Left"=>  Shoot<br> 
+"Mouse Left"=>  Shoot/punch/stab<br> 
 "Mouse Right"=> Aim With The Gun

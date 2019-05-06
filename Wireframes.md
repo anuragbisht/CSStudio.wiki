@@ -9,3 +9,9 @@
 # Main Screen 
 
 <a href="https://ibb.co/dmKyMzS"><img src="https://i.ibb.co/Y0jGQq6/Screen-Shot-2019-05-06-at-11-37-28-PM.png" alt="Screen-Shot-2019-05-06-at-11-37-28-PM" border="0"></a>
+
+
+
+***
+Note: More WireFrames will be added once all the mechanics are implemented.
+***
